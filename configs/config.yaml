@@ -1,0 +1,38 @@
+# Cancer Chatbot Configuration (LangChain & Google AI Version)
+# ==========================================================
+
+# Directory Paths
+paths:
+  input_folders:
+    - "Blood_cancer_pdfs"
+    - "breast_cancer_pdfs"
+    - "cancer_books_pdfs"
+    - "lung_cancer_pdfs"
+    - "scanned_pdfs"
+  extracted_json: "extracted_json"
+  extracted_images: "extracted_images"
+  vector_store: "data/vector_store"
+  kb_output: "knowledge_base"
+
+# Models
+models:
+  embedding: "models/text-embedding-004"
+  llm: "gemini-1.5-flash"
+  vision: "gemini-1.5-flash"
+
+# Chunker Settings
+chunking:
+  target_size: 700
+  min_size: 100
+  max_size: 1200
+  overlap: 100
+
+# Vector DB Settings
+vector_db:
+  index_name: "cancer_index_faiss"
+  top_k: 5
+
+# Generation Settings
+generation:
+  temperature: 0.1
+  max_tokens: 1024

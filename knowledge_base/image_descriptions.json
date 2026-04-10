@@ -1,0 +1,125 @@
+{
+  "metadata": {
+    "total_analyzed": 5,
+    "medical_images": 5,
+    "errors": 0,
+    "analyzed_at": "2026-04-09T12:15:10.575257"
+  },
+  "images": [
+    {
+      "image_path": "extracted_images/10050-medicare-and-you (1)_p1_img0.jpeg",
+      "image_filename": "10050-medicare-and-you (1)_p1_img0.jpeg",
+      "source_pdf": "10050-medicare-and-you (1).pdf",
+      "category": "blood_cancer",
+      "page_number": 1,
+      "width": 781,
+      "height": 733,
+      "file_size_bytes": 649848,
+      "format": "jpeg",
+      "hash": "c1148b27dde2",
+      "analysis": {
+        "description": "This diagram is not available for analysis as no text was detected, but given the context of blood cancer and the source being a Medicare document, it likely relates to treatment options or patient information.",
+        "image_type": "unknown",
+        "medical_relevance": "Understanding the content of this diagram could provide insights into blood cancer treatment, patient care, or Medicare coverage, which is crucial for patients and healthcare providers.",
+        "key_details": [
+          "No text detected",
+          "Context suggests blood cancer relevance",
+          "Source is a Medicare document"
+        ],
+        "visible_text": "No text detected"
+      }
+    },
+    {
+      "image_path": "extracted_images/10050-medicare-and-you (1)_p1_img1.jpeg",
+      "image_filename": "10050-medicare-and-you (1)_p1_img1.jpeg",
+      "source_pdf": "10050-medicare-and-you (1).pdf",
+      "category": "blood_cancer",
+      "page_number": 1,
+      "width": 781,
+      "height": 732,
+      "file_size_bytes": 447055,
+      "format": "jpeg",
+      "hash": "d277d992ee36",
+      "analysis": {
+        "description": "This diagram is not available for analysis as no text was detected, but given the context of blood cancer and the source being a Medicare document, it likely relates to treatment options or patient information.",
+        "image_type": "illustration",
+        "medical_relevance": "Understanding the content of this diagram is crucial for patients with blood cancer to make informed decisions about their care, as it may illustrate treatment pathways, disease progression, or management strategies.",
+        "key_details": [
+          "Lack of detectable text",
+          "Context suggests blood cancer relevance",
+          "Importance in patient education"
+        ],
+        "visible_text": "No text detected"
+      }
+    },
+    {
+      "image_path": "extracted_images/10050-medicare-and-you (1)_p1_img2.jpeg",
+      "image_filename": "10050-medicare-and-you (1)_p1_img2.jpeg",
+      "source_pdf": "10050-medicare-and-you (1).pdf",
+      "category": "blood_cancer",
+      "page_number": 1,
+      "width": 781,
+      "height": 732,
+      "file_size_bytes": 378517,
+      "format": "jpeg",
+      "hash": "f2441d2ce4de",
+      "analysis": {
+        "description": "This diagram is likely related to blood cancer, but without any detected text, its specific content and meaning are unclear. It may be an illustration or chart used to explain concepts or procedures related to blood cancer.",
+        "image_type": "illustration",
+        "medical_relevance": "Understanding blood cancer requires visual aids to explain complex concepts such as cell morphology, disease progression, and treatment options, making diagrams crucial for patient education and healthcare provider communication.",
+        "key_details": [
+          "Lack of text labels",
+          "Unclear purpose without context",
+          "Potential for educational use"
+        ],
+        "visible_text": "No text detected"
+      }
+    },
+    {
+      "image_path": "extracted_images/10050-medicare-and-you (1)_p1_img3.jpeg",
+      "image_filename": "10050-medicare-and-you (1)_p1_img3.jpeg",
+      "source_pdf": "10050-medicare-and-you (1).pdf",
+      "category": "blood_cancer",
+      "page_number": 1,
+      "width": 780,
+      "height": 732,
+      "file_size_bytes": 561867,
+      "format": "jpeg",
+      "hash": "3e2b63654ec5",
+      "analysis": {
+        "description": "This diagram is not available for analysis as no text was detected, but given the context of blood cancer and the source '10050-medicare-and-you', it likely pertains to information on Medicare coverage for blood cancer treatments or diagnostic procedures.",
+        "image_type": "Unknown",
+        "medical_relevance": "Understanding the content of this diagram is crucial for patients with blood cancer to navigate their treatment options and coverage under Medicare, which directly impacts their care and financial planning.",
+        "key_details": [
+          "Lack of detectable text",
+          "Context suggests relevance to blood cancer treatment or diagnosis",
+          "Importance of Medicare coverage for cancer patients"
+        ],
+        "visible_text": "No text detected"
+      }
+    },
+    {
+      "image_path": "extracted_images/10050-medicare-and-you (1)_p1_img4.jpeg",
+      "image_filename": "10050-medicare-and-you (1)_p1_img4.jpeg",
+      "source_pdf": "10050-medicare-and-you (1).pdf",
+      "category": "blood_cancer",
+      "page_number": 1,
+      "width": 793,
+      "height": 732,
+      "file_size_bytes": 541140,
+      "format": "jpeg",
+      "hash": "8d72d38117d8",
+      "analysis": {
+        "description": "This diagram is not available for analysis as no text was detected, but based on the context of blood cancer and the source '10050-medicare-and-you', it likely relates to information on Medicare coverage for blood cancer treatments or services.",
+        "image_type": "Unknown",
+        "medical_relevance": "Understanding the content of this diagram could provide insights into how Medicare supports patients with blood cancer, which is crucial for navigating the healthcare system and accessing necessary treatments.",
+        "key_details": [
+          "Lack of detectable text",
+          "Context suggests relation to blood cancer and Medicare",
+          "Potential relevance to patient care and treatment options"
+        ],
+        "visible_text": "No text detected"
+      }
+    }
+  ]
+}

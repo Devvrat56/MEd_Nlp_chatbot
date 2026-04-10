@@ -1,0 +1,75 @@
+{
+  "total_image_chunks": 5,
+  "chunks": [
+    {
+      "text": "[IMAGE - UNKNOWN]: This diagram is not available for analysis as no text was detected, but given the context of blood cancer and the source being a Medicare document, it likely relates to treatment options or patient information.\nKey Details: No text detected, Context suggests blood cancer relevance, Source is a Medicare document\nImportant Labels found: No text detected",
+      "source_file": "10050-medicare-and-you (1).pdf",
+      "category": "blood_cancer",
+      "page_range": [
+        1,
+        1
+      ],
+      "section_title": "Image: This diagram is not available for analysis as no t",
+      "content_type": "image",
+      "image_path": "extracted_images/10050-medicare-and-you (1)_p1_img0.jpeg",
+      "word_count": 59,
+      "char_count": 372
+    },
+    {
+      "text": "[IMAGE - ILLUSTRATION]: This diagram is not available for analysis as no text was detected, but given the context of blood cancer and the source being a Medicare document, it likely relates to treatment options or patient information.\nKey Details: Lack of detectable text, Context suggests blood cancer relevance, Importance in patient education\nImportant Labels found: No text detected",
+      "source_file": "10050-medicare-and-you (1).pdf",
+      "category": "blood_cancer",
+      "page_range": [
+        1,
+        1
+      ],
+      "section_title": "Image: This diagram is not available for analysis as no t",
+      "content_type": "image",
+      "image_path": "extracted_images/10050-medicare-and-you (1)_p1_img1.jpeg",
+      "word_count": 59,
+      "char_count": 386
+    },
+    {
+      "text": "[IMAGE - ILLUSTRATION]: This diagram is likely related to blood cancer, but without any detected text, its specific content and meaning are unclear. It may be an illustration or chart used to explain concepts or procedures related to blood cancer.\nKey Details: Lack of text labels, Unclear purpose without context, Potential for educational use\nImportant Labels found: No text detected",
+      "source_file": "10050-medicare-and-you (1).pdf",
+      "category": "blood_cancer",
+      "page_range": [
+        1,
+        1
+      ],
+      "section_title": "Image: This diagram is likely related to blood cancer, bu",
+      "content_type": "image",
+      "image_path": "extracted_images/10050-medicare-and-you (1)_p1_img2.jpeg",
+      "word_count": 60,
+      "char_count": 385
+    },
+    {
+      "text": "[IMAGE - UNKNOWN]: This diagram is not available for analysis as no text was detected, but given the context of blood cancer and the source '10050-medicare-and-you', it likely pertains to information on Medicare coverage for blood cancer treatments or diagnostic procedures.\nKey Details: Lack of detectable text, Context suggests relevance to blood cancer treatment or diagnosis, Importance of Medicare coverage for cancer patients\nImportant Labels found: No text detected",
+      "source_file": "10050-medicare-and-you (1).pdf",
+      "category": "blood_cancer",
+      "page_range": [
+        1,
+        1
+      ],
+      "section_title": "Image: This diagram is not available for analysis as no t",
+      "content_type": "image",
+      "image_path": "extracted_images/10050-medicare-and-you (1)_p1_img3.jpeg",
+      "word_count": 69,
+      "char_count": 472
+    },
+    {
+      "text": "[IMAGE - UNKNOWN]: This diagram is not available for analysis as no text was detected, but based on the context of blood cancer and the source '10050-medicare-and-you', it likely relates to information on Medicare coverage for blood cancer treatments or services.\nKey Details: Lack of detectable text, Context suggests relation to blood cancer and Medicare, Potential relevance to patient care and treatment options\nImportant Labels found: No text detected",
+      "source_file": "10050-medicare-and-you (1).pdf",
+      "category": "blood_cancer",
+      "page_range": [
+        1,
+        1
+      ],
+      "section_title": "Image: This diagram is not available for analysis as no t",
+      "content_type": "image",
+      "image_path": "extracted_images/10050-medicare-and-you (1)_p1_img4.jpeg",
+      "word_count": 69,
+      "char_count": 456
+    }
+  ]
+}
